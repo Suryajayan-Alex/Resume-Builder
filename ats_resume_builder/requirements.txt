@@ -1,0 +1,10 @@
+requests>=2.31.0
+python-docx>=1.1.0
+PyPDF2>=3.0.0
+python-dotenv>=1.0.0
+docx2pdf>=0.1.8
+Pillow>=10.0.0
+pyperclip>=1.8.2
+pytest>=8.0.0
+google-generativeai>=0.4.0
+# tkinter is built into Python, no need to list it here

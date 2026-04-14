@@ -1,0 +1,96 @@
+2026-03-20 18:36:22,367 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality..pdf (ext: .pdf)
+2026-03-20 18:36:22,801 [INFO] ai_engine: Preparing AI request. Combined input chars: 5529, Estimated tokens: 1382
+2026-03-20 18:36:22,802 [INFO] ai_engine: Calling OpenRouter API (openai/gpt-oss-120b:free) (Attempt 1/3)...
+2026-03-20 18:36:23,859 [ERROR] ai_engine: Error on attempt 1: 404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions
+2026-03-20 18:36:23,860 [WARNING] ai_engine: Retrying in 2s...
+2026-03-20 18:36:25,862 [INFO] ai_engine: Calling OpenRouter API (openai/gpt-oss-120b:free) (Attempt 2/3)...
+2026-03-20 18:36:26,449 [ERROR] ai_engine: Error on attempt 2: 404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions
+2026-03-20 18:36:26,450 [WARNING] ai_engine: Retrying in 4s...
+2026-03-20 18:36:30,451 [INFO] ai_engine: Calling OpenRouter API (openai/gpt-oss-120b:free) (Attempt 3/3)...
+2026-03-20 18:36:30,721 [ERROR] ai_engine: Error on attempt 3: 404 Client Error: Not Found for url: https://openrouter.ai/api/v1/chat/completions
+2026-03-20 18:36:30,721 [CRITICAL] ai_engine: AI Engine failed after all retry attempts.
+2026-03-23 10:09:04,230 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality.pdf (ext: .pdf)
+2026-03-23 10:09:04,429 [INFO] ai_engine: Preparing AI request. Combined input chars: 5010, Estimated tokens: 1252
+2026-03-23 10:09:04,429 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 10:09:25,940 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 10:09:50,512 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume.docx
+2026-03-23 10:09:50,513 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 10:09:50,562 [INFO] builder: Converting to PDF: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume.pdf
+2026-03-23 10:16:32,919 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality.pdf (ext: .pdf)
+2026-03-23 10:16:33,009 [INFO] ai_engine: Preparing AI request. Combined input chars: 5010, Estimated tokens: 1252
+2026-03-23 10:16:33,010 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 10:16:57,747 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 10:17:15,466 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume_20260323_101715.docx
+2026-03-23 10:17:15,467 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 10:17:29,496 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume_20260323_101729.docx
+2026-03-23 10:17:29,497 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 10:17:29,527 [INFO] builder: Converting to PDF: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume_20260323_101729.pdf
+2026-03-23 10:35:47,343 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality.pdf (ext: .pdf)
+2026-03-23 10:35:47,463 [INFO] ai_engine: Preparing AI request. Combined input chars: 4462, Estimated tokens: 1115
+2026-03-23 10:35:47,464 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 10:36:08,450 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 10:36:15,809 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume_20260323_103615.docx
+2026-03-23 10:36:15,809 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 10:59:10,444 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality..pdf (ext: .pdf)
+2026-03-23 10:59:10,637 [INFO] ai_engine: Preparing AI request. Combined input chars: 4711, Estimated tokens: 1177
+2026-03-23 10:59:10,637 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 10:59:33,773 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 11:00:26,823 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume.docx
+2026-03-23 11:00:26,823 [INFO] builder: Using template for generation.
+2026-03-23 11:03:26,536 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYANALEX_UAV.pdf (ext: .pdf)
+2026-03-23 11:03:26,635 [INFO] ai_engine: Preparing AI request. Combined input chars: 4101, Estimated tokens: 1025
+2026-03-23 11:03:26,636 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 11:03:46,461 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 11:04:15,868 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume_20260323_110415.docx
+2026-03-23 11:04:15,868 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 11:15:21,366 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYANALEX_CV.pdf (ext: .pdf)
+2026-03-23 11:15:21,550 [INFO] ai_engine: Preparing AI request. Combined input chars: 7267, Estimated tokens: 1816
+2026-03-23 11:15:21,552 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 11:15:46,583 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 11:16:17,198 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260323_111617.docx
+2026-03-23 11:16:17,199 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 11:17:18,333 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality.pdf (ext: .pdf)
+2026-03-23 11:17:18,469 [INFO] ai_engine: Preparing AI request. Combined input chars: 7300, Estimated tokens: 1825
+2026-03-23 11:17:18,470 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 11:17:41,241 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 11:18:14,213 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Bengaluru_Resume_20260323_111814.docx
+2026-03-23 11:18:14,213 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 12:58:14,470 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYANALEX_CV.pdf (ext: .pdf)
+2026-03-23 12:58:14,637 [INFO] ai_engine: Preparing AI request. Combined input chars: 7310, Estimated tokens: 1827
+2026-03-23 12:58:14,638 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 12:58:46,126 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 13:00:39,746 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260323_130039.docx
+2026-03-23 13:00:39,747 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 16:15:10,723 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYANALEX__CV.pdf (ext: .pdf)
+2026-03-23 16:15:10,825 [INFO] ai_engine: Preparing AI request. Combined input chars: 8173, Estimated tokens: 2043
+2026-03-23 16:15:10,825 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 16:15:47,588 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 16:16:04,382 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260323_161604.docx
+2026-03-23 16:16:04,382 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 16:34:34,686 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYANALEX__CV.pdf (ext: .pdf)
+2026-03-23 16:34:34,756 [INFO] ai_engine: Preparing AI request. Combined input chars: 7273, Estimated tokens: 1818
+2026-03-23 16:34:34,756 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 16:35:01,717 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 16:35:21,266 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260323_163521.docx
+2026-03-23 16:35:21,266 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-23 16:45:16,515 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYANALEX__CV.pdf (ext: .pdf)
+2026-03-23 16:45:16,617 [INFO] ai_engine: Preparing AI request. Combined input chars: 8870, Estimated tokens: 2217
+2026-03-23 16:45:16,618 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-23 16:45:50,495 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-23 16:46:19,305 [INFO] ai_engine: Calling Gemini API to re-parse edited text back to JSON format...
+2026-03-23 16:46:38,726 [INFO] ai_engine: Calling Gemini API to re-parse edited text back to JSON format...
+2026-03-23 16:47:08,155 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260323_164708.docx
+2026-03-23 16:47:08,156 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-24 15:21:48,852 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/Suryajayan_Alex_Quality..pdf (ext: .pdf)
+2026-03-24 15:21:49,032 [INFO] ai_engine: Preparing AI request. Combined input chars: 6847, Estimated tokens: 1711
+2026-03-24 15:21:49,032 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-24 15:22:18,331 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-24 15:22:18,334 [INFO] ai_engine: Calling Gemini API to generate cover letter...
+2026-03-24 15:22:45,440 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260324_152245.docx
+2026-03-24 15:22:45,441 [INFO] builder: No template provided or found. Building from scratch.
+2026-03-24 15:46:04,575 [INFO] parser: Parsing document: C:/Users/suryajayan.alex/Downloads/SURYA JAYAN_ALEX.pdf (ext: .pdf)
+2026-03-24 15:46:04,686 [INFO] ai_engine: Preparing AI request. Combined input chars: 10485, Estimated tokens: 2621
+2026-03-24 15:46:04,687 [INFO] ai_engine: Calling Gemini API (gemini-2.5-flash) (Attempt 1/3)...
+2026-03-24 15:46:23,289 [INFO] ai_engine: Gemini response received and validated successfully.
+2026-03-24 15:46:39,205 [INFO] builder: Building DOCX: outputs\SURYA_JAYANALEX_Asteria_Aerospace_Limited_Resume_20260324_154639.docx
+2026-03-24 15:46:39,206 [INFO] builder: No template provided or found. Building from scratch.
